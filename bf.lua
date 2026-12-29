@@ -180,7 +180,7 @@ local function teleportToFruit(fruit)
 
     if target then
         pcall(function()
-            root.CFrame = CFrame.new(target + Vector3.new(0, 3, 0))
+            root.AssemblyLinearVelocity = CFrame.new(target + Vector3.new(0, 3, 0))
         end)
         return true
     end
